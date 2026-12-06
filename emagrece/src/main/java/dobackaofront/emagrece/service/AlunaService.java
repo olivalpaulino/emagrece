@@ -2,7 +2,7 @@ package dobackaofront.emagrece.service;
 
 
 import dobackaofront.emagrece.entity.Aluna;
-import dobackaofront.emagrece.exceptions.ResourceNotFoundException;
+import dobackaofront.emagrece.shared.exceptions.ResourceNotFoundException;
 import dobackaofront.emagrece.repository.AlunaRepository;
 import org.springframework.stereotype.Service;
 
